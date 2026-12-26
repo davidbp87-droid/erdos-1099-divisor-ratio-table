@@ -28,8 +28,12 @@ h_3, Σd_{i+1}/d_i−τ−log n, and max gap ratio−1 (always 1, from 2/1).
 Divisors are enumerated exactly as integers from the prime factorisation;
 sums use math.fsum.
 
-Headlines: h_2(32!)≈3.363414 and decreasing in n; h_2(lcm(1..64))≈3.328729
-and decreasing; primorial h_2 peaks at k=6 (≈5.015316) then decreases to
+Headlines (corrected 2026-12-26, see FOLLOWUP.md): h_2(32!)≈3.363414,
+trending down from a peak of ≈3.803694 at n=9 but not monotone
+(rises at n=12, 16, 18, 24, 27, 32 after the peak, including
+h_2(32!)>h_2(31!)); h_2(lcm(1..64))≈3.328729, trending down from a
+peak at n=7 with one further rise at n=11; primorial h_2 peaks at
+k=6 (≈5.015316) then decreases at every tabulated step to
 ≈4.383854 at k=21. h_3 similarly settles near 2.406 (factorials), 2.405
 (lcm), 3.067 (primorials). The excess Σratios−τ−log n stays positive and
 shrinks (≈0.191, 0.174, 0.552 at the largest rows). Finite data only; no
@@ -42,8 +46,10 @@ for all small rows (factorial n≤12, lcm n≤20, primorial k≤8);
 `Decimal(60)` recomputation of large rows 25!, lcm(1..49), primorial
 k=17; τ and endpoint checks; negative control — dropping divisor 1
 changes h_2. Clean-copy reproduction: `sh run.sh` (nice; a few minutes
-under load).
+under load). `check_trend.py`: complete rise lists for h_2/h_3 in
+all three families, asserted against results.csv (see FOLLOWUP.md).
 
 ## Files
 
-`main.py`, `verify.py`, `run.sh`, `results.csv`, `log.txt`, `SUBMISSION.md`.
+`main.py`, `verify.py`, `check_trend.py`, `run.sh`, `results.csv`,
+`log.txt`, `README.md`, `SUBMISSION.md`, `FOLLOWUP.md`, `SHA256SUMS`.

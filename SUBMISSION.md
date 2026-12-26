@@ -18,3 +18,8 @@ far as the dated searches recorded there could determine, which is not a
 proof of priority.
 
 Repository: https://github.com/davidbp87-droid/erdos-1099-divisor-ratio-table
+
+Correction (2026-12-26, FOLLOWUP.md): the original headline
+'decreasing in n' for h_2(n!) was false (h_2(32!)>h_2(31!)); the
+correct description is trending down, with complete rise lists in
+FOLLOWUP.md. The table is unchanged.
